@@ -71,20 +71,13 @@ That's enough for BotWave to register and cache the new path. From that point on
 
 It's a good real-world example of how minimal a custom backend can be: it accepts the same arguments as `bw_custom`, ignores the ones it doesn't need (like `-freq`), and just plays audio through the system's audio output.
 
-### Building it
-
-```bash
-sudo apt install libasound2-dev libsndfile1-dev
-git clone https://github.com/douxxtech/bw_jack.git
-cd bw_jack
-gcc bw_jack.c -o bw_jack -lasound -lsndfile
-```
-
 ### Installing it
 
 ```bash
-sudo mkdir -p /opt/BotWave/backends/bw_jack
-sudo cp bw_jack /opt/BotWave/backends/bw_jack/bw_jack
+sudo mkdir -p /opt/BotWave/backends/bw_jack \
+&& curl -fsSL "https://github.com/douxxtech/bw_jack/releases/latest/download/bw_jack_$(uname -m).tar.gz" \
+| sudo tar -xz -C /opt/BotWave/backends/bw_jack bw_jack
+
 ```
 
 ### Registering it with BotWave
