@@ -9,6 +9,7 @@ Find more help about automation in [`Main/Automate your setup`](https://github.c
 Currently, this directory contains:
 - The `update-botwave` command, that runs `bw-update` then restarts the `bw-server` or `bw-local` systemd service.
 - The `set-prompt` command, that updates the command prompt.
+- The `swbak` command, that allows the user to easily switch [backends](https://github.com/dpipstudio/botwave/wiki/Integrating-custom-backends).
 - A welcome banner on server and local client startup.
 - A welcome banner for remote clients joins and leaves.
 - A "Last login on" SSH-like log on remote client joins.
