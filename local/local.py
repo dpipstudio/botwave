@@ -135,7 +135,7 @@ class BotWaveLocal:
 async def main():
     check() # from shared.cat
 
-    parser = argparse.ArgumentParser(prog="bw-local", description='BotWave Local Client')
+    parser = argparse.ArgumentParser(prog="bw-local", description='BotWave Local Client', exit_on_error=False)
     parser.add_argument('--upload-dir', default=None, help='Directory to store uploaded files')
     parser.add_argument('--handlers-dir', default=None, help='Directory to retrieve l_ handlers from')
     parser.add_argument('--skip-checks', action=argparse.BooleanOptionalAction, help='Skip system requirements checks')
@@ -145,7 +145,14 @@ async def main():
     parser.add_argument('--talk', action=argparse.BooleanOptionalAction, help='Show debug logs')
     parser.add_argument('--config', type=str, help='Path to a config file to load into environment')
     parser.add_argument('-v', '--version', action="store_true", default=False, help='Display version information')
-    args = parser.parse_args()
+
+    try:
+        args = parser.parse_args()
+
+    except argparse.ArgumentError as e:
+        parser.print_help()
+        Log.error(str(e))
+        return
 
     if args.version:
         print_version("local client")

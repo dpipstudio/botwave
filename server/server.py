@@ -249,7 +249,7 @@ def fail_banner():
 async def main():
     check()
 
-    parser = argparse.ArgumentParser(prog="bw-server", description='BotWave Server')
+    parser = argparse.ArgumentParser(prog="bw-server", description='BotWave Server', exit_on_error=False)
     parser.add_argument('--host', default=None, help='Server host')
     parser.add_argument('--port', type=int, default=None, help='Server port')
     parser.add_argument('--fport', type=int, default=None, help='File transfer (HTTP) port')
@@ -262,7 +262,14 @@ async def main():
     parser.add_argument('--config', type=str, help='Path to a config file to load into environment')
     parser.add_argument('--daemon', action=argparse.BooleanOptionalAction, help='Run in non-interactive daemon mode')
     parser.add_argument('-v', '--version', action="store_true", default=False, help='Display version information')
-    args = parser.parse_args()
+
+    try:
+        args = parser.parse_args()
+
+    except argparse.ArgumentError as e:
+        parser.print_help()
+        Log.error(str(e))
+        return
 
     if args.version:
         print_version("server")
