@@ -1,6 +1,10 @@
 {
   "releases": [
     {
+      "codename": "v1.2.14-olax-rev-1",
+      "commit": "e1caf1247b163fcb624224ebbf90a6ca9cbbadd6"
+    },
+    {
       "codename": "v1.2.14-olax",
       "commit": "7a947a24b78eaabb71c6807294b27ab2fff2eb53"
     },
