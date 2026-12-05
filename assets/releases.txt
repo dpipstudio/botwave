@@ -14,6 +14,14 @@
 # - Release description: detailed information about the release
 # - =--- END ---=: marks the end of the release 
 
+=--- v1.2.14-olax-rev-1 ---=
+### What Changed
+- **Fixed false crash banner on bad arguments**: Starting `bw-server`, `bw-client` or `bw-local` with an unknown or misspelled option (for example `bw-local --skip-chcks`) used to print the help, and then also show the "had a fatal error" banner, as if BotWave had crashed. Now it prints the help followed by a clear error message, and exits cleanly with no crash banner.
+
+- **New `swbak` example command**: The `examples/` directory now includes `swbak`, a command to switch the [backend](https://github.com/dpipstudio/botwave/wiki/Integrating-custom-backends) BotWave uses to broadcast audio. Run `swbak list` to see the available backends, or `swbak <backend_name>` to switch to one. The change applies right away and is kept after a restart. To get it, install the examples again with `sudo bash install.sh` from that directory.
+
+=--- END ---=
+
 =--- v1.2.14-olax ---=
 ### What Changed
 - **Richer `status`**: `status` now also shows the PS / RT / PI, whether the broadcast is looping, and the backend in use. If the queue has files, it shows its state and position too (paused or playing, `[2/5]`). This works on `bw-local`, and on `bw-server` when you query clients (`status all`, `status <target>`).
