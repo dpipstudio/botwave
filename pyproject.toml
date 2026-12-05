@@ -19,9 +19,18 @@ dev = [
     "websockets==13.1",
     "pysstv",
     "numpy",
-    "pillow"
+    "pillow",
+
+    # poethepoet for task running
+    "poethepoet"
 ]
 
+[tool.poe.tasks]
+"run:client" = "python ${POE_ROOT}/client/client.py"
+"run:local"  = "python ${POE_ROOT}/local/local.py"
+"run:server" = "python ${POE_ROOT}/server/server.py"
+"install"    = "bash ${POE_ROOT}/scripts/install.sh both --no-alsa --log"
+"uninstall"  = "bash ${POE_ROOT}/scripts/uninstall.sh"
 
 [tool.pyright]
 include = ["."]
