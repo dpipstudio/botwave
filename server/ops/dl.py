@@ -5,6 +5,7 @@ from typing import Any
 from shared.logger import Log
 from shared.ops import CliOp
 from shared.protocol import Commands
+from shared.security import URLValidator
 
 class DownloadOp(CliOp):
     """
@@ -48,6 +49,10 @@ The destination filename is deducted from the <url> if
             if not targets:
                 Log.warning("No client(s) found matching the query")
                 return
+
+        if not URLValidator.is_web_url(url):
+            Log.error("Only http and https URLs are allowed")
+            return
 
         if not destination:
             url_path = urllib.parse.urlparse(url).path

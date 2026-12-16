@@ -11,7 +11,7 @@ from shared.env import Env
 from shared.logger import Log
 from shared.ops import CliOp
 from shared.protocol import PROTOCOL_VERSION
-from shared.security import PathValidator, SecurityError
+from shared.security import PathValidator, SecurityError, URLValidator
 
 class DownloadOp(CliOp):
     """
@@ -61,6 +61,10 @@ Other positional arguments:
             if not url:
                 return
 
+
+        if not URLValidator.is_web_url(url):
+            Log.error("Only http and https URLs are allowed")
+            return
 
         try:
             headers = {

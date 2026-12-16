@@ -11,7 +11,7 @@ from shared.env import Env
 from shared.logger import Log
 from shared.ops import GeneralOp
 from shared.protocol import Commands, ParsedCommand, PROTOCOL_VERSION
-from shared.security import PathValidator, SecurityError
+from shared.security import PathValidator, SecurityError, URLValidator
 
 class DownloadOp(GeneralOp):
     """
@@ -125,6 +125,9 @@ class DownloadOp(GeneralOp):
 
 
     def download(self, url: str, dest_path: str):
+        if not URLValidator.is_web_url(url):
+            raise SecurityError("Only http and https URLs are allowed")
+
         headers = {
             "User-Agent": Env.get("DOWNLOAD_UA", f"BotWaveDownloads/{PROTOCOL_VERSION} (+https://github.com/dpipstudio/botwave/)")
         }
