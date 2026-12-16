@@ -1,11 +1,11 @@
 import shlex
-from pathlib import Path
+from pathlib          import Path
 
-from shared.dirutils import BW_PATH
-from shared.logger import Log
-from shared.ops import AliasOp, CliOp
-from shared.prompt import COMMANDS
-from shared.registry import Registry
+from shared.dirutils  import BW_PATH
+from shared.logger    import Log
+from shared.ops       import AliasOp, CliOp
+from shared.prompt    import COMMANDS
+from shared.registry  import Registry
 
 class Aliases:
     def __init__(self, is_server: bool = True) -> None:

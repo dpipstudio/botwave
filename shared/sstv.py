@@ -1,18 +1,19 @@
 from pathlib import Path
 from typing import Optional
 
-from shared.env import Env
-from shared.logger import Log
+from shared.env            import Env
+from shared.logger         import Log
 
 try:
-    from pysstv.color import MODES as COLOR_MODES
-    from pysstv.grayscale import MODES as GRAYSCALE_MODES
+    from pysstv.color      import MODES as COLOR_MODES
+    from pysstv.grayscale  import MODES as GRAYSCALE_MODES
     modes = list(COLOR_MODES) + list(GRAYSCALE_MODES)
     mode_map = {cls.__name__.lower(): cls for cls in modes}
 
 except ImportError:
     mode_map = None
     modes = None
+
 
 def get_best_sstv_mode(width: int, height: int):
     if mode_map is None or modes is None:

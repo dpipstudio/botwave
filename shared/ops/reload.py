@@ -1,11 +1,12 @@
 import inspect
-from pathlib import Path
-from typing import Any
+from pathlib          import Path
+from typing           import Any
 
-import shared.prompt as prompt
-from shared.dirutils import BW_PATH
-from shared.logger import Log
-from shared.ops import CliOp
+import shared.prompt  as prompt
+from shared.dirutils  import BW_PATH
+from shared.logger    import Log
+from shared.ops       import CliOp
+
 
 class ReloadCliOp(CliOp):
     """

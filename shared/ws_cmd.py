@@ -1,14 +1,14 @@
 import asyncio
 import threading
 import re
-from typing import Awaitable, Callable
-from websockets.exceptions import ConnectionClosed
-from websockets.asyncio.server import ServerConnection, serve
+from typing                     import Awaitable, Callable
+from websockets.exceptions      import ConnectionClosed
+from websockets.asyncio.server  import ServerConnection, serve
 
+from shared.env                 import Env
+from shared.logger              import Log
+from shared.registry            import Registry
 
-from shared.env import Env
-from shared.logger import Log
-from shared.registry import Registry
 
 class WSCMDH: # WebSocket Command Handler
     

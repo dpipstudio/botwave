@@ -1,8 +1,9 @@
 import shlex
-from typing import Any, TYPE_CHECKING
+from typing               import Any, TYPE_CHECKING
 
 if TYPE_CHECKING:
-    from shared.registry import Registry
+    from shared.registry  import Registry
+
 
 class GeneralOp:
     commands: dict[str, str] = {}

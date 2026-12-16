@@ -1,16 +1,17 @@
 import importlib.util
 import traceback
-from pathlib import Path
-from typing import Any, Callable, TYPE_CHECKING
+from pathlib            import Path
+from typing             import Any, Callable, TYPE_CHECKING
 
-from shared.env import Env
-from shared.logger import Log
+from shared.env         import Env
+from shared.logger      import Log
 
 if TYPE_CHECKING:
-    from client.client import BotWaveClient
-    from local.local import BotWaveLocal
-    from server.server import BotWaveServer
-    from shared.ops import CliOp, GeneralOp
+    from client.client  import BotWaveClient
+    from local.local    import BotWaveLocal
+    from server.server  import BotWaveServer
+    from shared.ops     import CliOp, GeneralOp
+
 
 # exception explicitly raised to pass a message to the dispatcher
 class UpperException(Exception):

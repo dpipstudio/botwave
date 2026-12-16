@@ -1,14 +1,15 @@
 import ssl
-from pathlib import Path
-from typing import Any
+from pathlib          import Path
+from typing           import Any
 
-from shared.dirutils import BW_TMP
-from shared.http import BWHTTPFileServer
-from shared.logger import Log
-from shared.ops import GeneralOp
-from shared.registry import UpperException
-from shared.socket import BWWebSocketServer
-from shared.tls import gen_cert, save_cert
+from shared.dirutils  import BW_TMP
+from shared.http      import BWHTTPFileServer
+from shared.logger    import Log
+from shared.ops       import GeneralOp
+from shared.registry  import UpperException
+from shared.socket    import BWWebSocketServer
+from shared.tls       import gen_cert, save_cert
+
 
 class StartupOp(GeneralOp):
     """

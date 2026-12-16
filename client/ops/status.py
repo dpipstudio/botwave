@@ -1,9 +1,10 @@
 import time
-from pathlib import Path
-from typing import Any
+from pathlib          import Path
+from typing           import Any
 
-from shared.ops import GeneralOp
-from shared.protocol import Commands, ParsedCommand
+from shared.ops       import GeneralOp
+from shared.protocol  import Commands, ParsedCommand
+
 
 class StatusOp(GeneralOp):
     """

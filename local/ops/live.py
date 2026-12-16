@@ -1,14 +1,15 @@
 import time
-from pathlib import Path
-from piwave import PiWave
-from piwave.backends import backend_classes
-from typing import Any
+from pathlib           import Path
+from piwave            import PiWave
+from piwave.backends   import backend_classes
+from typing            import Any
 
-from shared.bw_custom import BWCustom
-from shared.env import Env
-from shared.logger import Log
-from shared.ops import CliOp
-from shared.utils import parse_freq
+from shared.bw_custom  import BWCustom
+from shared.env        import Env
+from shared.logger     import Log
+from shared.ops        import CliOp
+from shared.utils      import parse_freq
+
 
 class LiveOp(CliOp):
     """

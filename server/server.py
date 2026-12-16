@@ -13,38 +13,39 @@ import re
 import shlex
 import sys
 import traceback
-from datetime import datetime
-from pathlib import Path
-from prompt_toolkit.formatted_text import ANSI
-from prompt_toolkit.patch_stdout import patch_stdout
-from typing import Any, TYPE_CHECKING
-from websockets.asyncio.server import ServerConnection
+from datetime                       import datetime
+from pathlib                        import Path
+from prompt_toolkit.formatted_text  import ANSI
+from prompt_toolkit.patch_stdout    import patch_stdout
+from typing                         import Any, TYPE_CHECKING
+from websockets.asyncio.server      import ServerConnection
 
 # using this to access to the shared dir files
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 
-from shared.aliases import Aliases
-from shared.alsa import Alsa
-from shared.cat import check
-from shared.custom_cmds import CCMD
-from shared.dirutils import BW_PATH
-from shared.env import Env
-from shared.handlers import HandlerExecutor
-from shared.http import BWHTTPFileServer
-from shared.logger import Log
-from shared.ops import CliOp
-from shared.prompt import get_prompt
-from shared.protocol import Commands, ProtocolParser, PROTOCOL_VERSION
-from shared.queue import Queue
-from shared.registry import Registry, UpperException
-from shared.socket import BWWebSocketServer
-from shared.tips import TipEngine
-from shared.utils import crashout, set_prio
-from shared.version import print_version, warn_new_ver
-from shared.ws_cmd import WSCMDH
+from shared.aliases                 import Aliases
+from shared.alsa                    import Alsa
+from shared.cat                     import check
+from shared.custom_cmds             import CCMD
+from shared.dirutils                import BW_PATH
+from shared.env                     import Env
+from shared.handlers                import HandlerExecutor
+from shared.http                    import BWHTTPFileServer
+from shared.logger                  import Log
+from shared.ops                     import CliOp
+from shared.prompt                  import get_prompt
+from shared.protocol                import Commands, ProtocolParser, PROTOCOL_VERSION
+from shared.queue                   import Queue
+from shared.registry                import Registry, UpperException
+from shared.socket                  import BWWebSocketServer
+from shared.tips                    import TipEngine
+from shared.utils                   import crashout, set_prio
+from shared.version                 import print_version, warn_new_ver
+from shared.ws_cmd                  import WSCMDH
 
 if TYPE_CHECKING:
-    from ops.register import BotWaveClient
+    from ops.register               import BotWaveClient
+
 
 class BotWaveServer:
     """

@@ -1,10 +1,11 @@
 import fnmatch
 import os
-from typing import Any
+from typing         import Any
 
-from shared.env import Env
-from shared.logger import Log
-from shared.ops import CliOp
+from shared.env     import Env
+from shared.logger  import Log
+from shared.ops     import CliOp
+
 
 class GetOp(CliOp):
     """

@@ -1,8 +1,9 @@
 import os
 import re
-from typing import Any
+from typing           import Any
 
-from shared.dirutils import BW_PATH
+from shared.dirutils  import BW_PATH
+
 
 class EnvManager:
     """Manages environment variables with support for .env files and typed access."""

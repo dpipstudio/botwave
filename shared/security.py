@@ -1,6 +1,7 @@
 import os
 import urllib.parse
 
+
 class SecurityError(Exception):
     pass
 

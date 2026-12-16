@@ -1,8 +1,9 @@
 import shlex
-from typing import Any
+from typing         import Any
 
-from shared.logger import Log
-from shared.ops import AliasOp, CliOp
+from shared.logger  import Log
+from shared.ops     import AliasOp, CliOp
+
 
 class AliasCmdOp(CliOp):
     """

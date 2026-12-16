@@ -1,9 +1,10 @@
-from pathlib import Path
-import morse_talk as mtalk
+from pathlib        import Path
+import morse_talk   as mtalk
 import wave
-from typing import Any
+from typing         import Any
 
-from shared.logger import Log
+from shared.logger  import Log
+
 
 def morse_timings(wpm: int):
     dot = 1.2 / wpm

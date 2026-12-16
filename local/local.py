@@ -12,33 +12,34 @@ import asyncio
 import re
 import shlex
 import sys
-from pathlib import Path
-from piwave import PiWave
-from prompt_toolkit.formatted_text import ANSI
-from prompt_toolkit.patch_stdout import patch_stdout
-from typing import Any
+from pathlib                        import Path
+from piwave                         import PiWave
+from prompt_toolkit.formatted_text  import ANSI
+from prompt_toolkit.patch_stdout    import patch_stdout
+from typing                         import Any
 
 # using this to access to the shared dir files
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 
-from shared.aliases import Aliases
-from shared.alsa import Alsa
-from shared.cat import check
-from shared.custom_cmds import CCMD
-from shared.dirutils import BW_PATH
-from shared.env import Env
-from shared.handlers import HandlerExecutor
-from shared.logger import Log
-from shared.ops import CliOp
-from shared.prompt import get_prompt
-from shared.pw_monitor import PWM
-from shared.queue import Queue
-from shared.registry import Registry, UpperException
-from shared.syscheck import check_requirements
-from shared.tips import TipEngine
-from shared.utils import crashout, set_prio
-from shared.version import print_version, warn_new_ver
-from shared.ws_cmd import WSCMDH
+from shared.aliases                 import Aliases
+from shared.alsa                    import Alsa
+from shared.cat                     import check
+from shared.custom_cmds             import CCMD
+from shared.dirutils                import BW_PATH
+from shared.env                     import Env
+from shared.handlers                import HandlerExecutor
+from shared.logger                  import Log
+from shared.ops                     import CliOp
+from shared.prompt                  import get_prompt
+from shared.pw_monitor              import PWM
+from shared.queue                   import Queue
+from shared.registry                import Registry, UpperException
+from shared.syscheck                import check_requirements
+from shared.tips                    import TipEngine
+from shared.utils                   import crashout, set_prio
+from shared.version                 import print_version, warn_new_ver
+from shared.ws_cmd                  import WSCMDH
+
 
 class BotWaveLocal:
     """

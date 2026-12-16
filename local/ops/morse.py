@@ -1,13 +1,14 @@
 import hashlib
-from pathlib import Path
-from typing import Any
+from pathlib          import Path
+from typing           import Any
 
-from shared.dirutils import BW_TMP
-from shared.env import Env
-from shared.logger import Log
-from shared.morser import text_to_morse
-from shared.ops import CliOp
-from shared.utils import parse_freq
+from shared.dirutils  import BW_TMP
+from shared.env       import Env
+from shared.logger    import Log
+from shared.morser    import text_to_morse
+from shared.ops       import CliOp
+from shared.utils     import parse_freq
+
 
 class MorseOp(CliOp):
     """

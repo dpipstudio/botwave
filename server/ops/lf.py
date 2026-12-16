@@ -1,9 +1,9 @@
 import json
-from typing import Any
+from typing           import Any
 
-from shared.logger import Log
-from shared.ops import CliOp
-from shared.protocol import Commands
+from shared.logger    import Log
+from shared.ops       import CliOp
+from shared.protocol  import Commands
 
 class ListFilesOp(CliOp):
     """

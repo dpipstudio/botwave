@@ -1,13 +1,13 @@
 import shlex
 import re
+from prompt_toolkit               import PromptSession
+from prompt_toolkit.auto_suggest  import AutoSuggest, Suggestion
+from prompt_toolkit.document      import Document
+from prompt_toolkit.history       import FileHistory, InMemoryHistory
+from prompt_toolkit.key_binding   import KeyBindings, KeyPressEvent
+from prompt_toolkit.validation    import Validator, ValidationError
+from typing                       import Any
 
-from prompt_toolkit import PromptSession
-from prompt_toolkit.auto_suggest import AutoSuggest, Suggestion
-from prompt_toolkit.document import Document
-from prompt_toolkit.history import FileHistory, InMemoryHistory
-from prompt_toolkit.key_binding import KeyBindings, KeyPressEvent
-from prompt_toolkit.validation import Validator, ValidationError
-from typing import Any
 
 COMMANDS: dict[str, str] = {}
 

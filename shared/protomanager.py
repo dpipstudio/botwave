@@ -1,8 +1,9 @@
 import asyncio
-from typing import Callable, Awaitable, Any, TypedDict
+from typing           import Callable, Awaitable, Any, TypedDict
 
-from shared.logger import Log
-from shared.protocol import ProtocolParser, Commands, gen_tx, ParsedCommand
+from shared.logger    import Log
+from shared.protocol  import ProtocolParser, Commands, gen_tx, ParsedCommand
+
 
 class CmdContext(TypedDict):
     command: str

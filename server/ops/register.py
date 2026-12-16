@@ -1,13 +1,14 @@
-from datetime import datetime
-from typing import Any
-from websockets.asyncio.server import ServerConnection
+from datetime                   import datetime
+from typing                     import Any
+from websockets.asyncio.server  import ServerConnection
 
-from shared.env import Env
-from shared.logger import Log
-from shared.protocol import Commands, ProtocolParser, ParsedCommand, PROTOCOL_VERSION
-from shared.protomanager import ProtoManager
-from shared.ops import GeneralOp
-from shared.version import versions_compatible
+from shared.env                 import Env
+from shared.logger              import Log
+from shared.protocol            import Commands, ProtocolParser, ParsedCommand, PROTOCOL_VERSION
+from shared.protomanager        import ProtoManager
+from shared.ops                 import GeneralOp
+from shared.version             import versions_compatible
+
 
 class BotWaveClient:
     """

@@ -1,8 +1,9 @@
 import re
-from typing import Any, Callable
+from typing         import Any, Callable
 
-from shared.logger import Log
-from shared.ops import AliasOp, CliOp
+from shared.logger  import Log
+from shared.ops     import AliasOp, CliOp
+
 
 class CommandInfo:
     name: str

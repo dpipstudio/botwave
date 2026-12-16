@@ -1,9 +1,10 @@
-from typing import Any
-from websockets.asyncio.server import ServerConnection
+from typing                     import Any
+from websockets.asyncio.server  import ServerConnection
 
-from shared.logger import Log
-from shared.ops import GeneralOp
-from shared.protocol import Commands, ParsedCommand
+from shared.logger              import Log
+from shared.ops                 import GeneralOp
+from shared.protocol            import Commands, ParsedCommand
+
 
 class ClientMsgOp(GeneralOp):
     """

@@ -1,8 +1,9 @@
-from pprint import pformat
-from typing import Any
+from pprint         import pformat
+from typing         import Any
 
-from shared.logger import Log
-from shared.ops import CliOp
+from shared.logger  import Log
+from shared.ops     import CliOp
+
 
 class PrintOp(CliOp):
     """

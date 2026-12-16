@@ -6,6 +6,7 @@ from shared.env import Env
 from shared.logger import Log
 from shared.ops import CliOp
 
+
 class GetOp(CliOp):
     """
     The 'get' command OP. Prints the given environment vars values.

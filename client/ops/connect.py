@@ -1,19 +1,20 @@
 import asyncio
 import platform
 import ssl
-from pathlib import Path
-from typing import Any
+from pathlib              import Path
+from typing               import Any
 
-from shared.dirutils import BW_TMP
-from shared.env import Env
-from shared.http import BWHTTPFileClient
-from shared.logger import Log
-from shared.ops import GeneralOp
-from shared.protocol import Commands, ParsedCommand, PROTOCOL_VERSION
-from shared.protomanager import ProtoManager
-from shared.registry import UpperException
-from shared.socket import BWWebSocketClient
-from shared.version import get_release_version
+from shared.dirutils      import BW_TMP
+from shared.env           import Env
+from shared.http          import BWHTTPFileClient
+from shared.logger        import Log
+from shared.ops           import GeneralOp
+from shared.protocol      import Commands, ParsedCommand, PROTOCOL_VERSION
+from shared.protomanager  import ProtoManager
+from shared.registry      import UpperException
+from shared.socket        import BWWebSocketClient
+from shared.version       import get_release_version
+
 
 class ConnectOp(GeneralOp):
     """

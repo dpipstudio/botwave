@@ -1,11 +1,12 @@
 import urllib.request
 import urllib.error
-from typing import Optional
+from typing           import Optional
 
-from shared.dirutils import BW_PATH
-from shared.env import Env
-from shared.logger import Log
-from shared.protocol import PROTOCOL_VERSION
+from shared.dirutils  import BW_PATH
+from shared.env       import Env
+from shared.logger    import Log
+from shared.protocol  import PROTOCOL_VERSION
+
 
 # if mismatch of 1st or 2nd part of ver: error
 LATEST_CHECK_URL = "https://botwave.dpip.lol/api/latest/" # line 1 = proto, line 2 = release

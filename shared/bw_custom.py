@@ -1,10 +1,9 @@
-# piwave/backend/bw_custom.py
+from piwave.backends.base  import Backend, BackendError
+from pathlib               import Path
 
-from piwave.backends.base import Backend, BackendError
-from pathlib import Path
+from shared.dirutils       import BW_PATH
+from shared.env            import Env
 
-from shared.dirutils import BW_PATH
-from shared.env import Env
 
 class BWCustom(Backend):
     @property

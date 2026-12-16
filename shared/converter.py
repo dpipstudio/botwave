@@ -1,8 +1,9 @@
 import subprocess
 import os
 
-from shared.env import Env
-from shared.logger import Log
+from shared.env     import Env
+from shared.logger  import Log
+
 
 SUPPORTED_EXTENSIONS = [
     "mp3","aac","m4a","ogg","oga","flac","wma","alac","amr","awb","opus",
@@ -12,7 +13,6 @@ SUPPORTED_EXTENSIONS = [
 
 class ConvertError(Exception):
     pass
-
 
 class Converter:
     @staticmethod

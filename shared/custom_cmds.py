@@ -1,11 +1,12 @@
 import shlex
-from pathlib import Path
-from typing import Any
+from pathlib          import Path
+from typing           import Any
 
-from shared.env import Env
-from shared.logger import Log
-from shared.ops import CliOp
-from shared.registry import Registry
+from shared.env       import Env
+from shared.logger    import Log
+from shared.ops       import CliOp
+from shared.registry  import Registry
+
 
 class CustomCommand:
     path: Path

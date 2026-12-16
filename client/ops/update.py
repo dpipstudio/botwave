@@ -1,14 +1,15 @@
 import asyncio
 import re
 import shlex
-from pathlib import Path
-from typing import Any
+from pathlib          import Path
+from typing           import Any
 
-from shared.dirutils import BW_TMP
-from shared.logger import Log
-from shared.ops import GeneralOp
-from shared.protocol import Commands, ParsedCommand
-from shared.registry import UpperException
+from shared.dirutils  import BW_TMP
+from shared.logger    import Log
+from shared.ops       import GeneralOp
+from shared.protocol  import Commands, ParsedCommand
+from shared.registry  import UpperException
+
 
 class UpdateOp(GeneralOp):
     """

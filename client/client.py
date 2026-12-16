@@ -10,28 +10,29 @@
 import argparse
 import asyncio
 import sys
-from pathlib import Path
-from piwave import PiWave
-from typing import Any
+from pathlib              import Path
+from piwave               import PiWave
+from typing               import Any
 
 # using this to access to the shared dir files
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 
-from shared.alsa import Alsa
-from shared.cat import check
-from shared.dirutils import BW_PATH
-from shared.env import Env
-from shared.http import BWHTTPFileClient
-from shared.logger import Log
-from shared.protocol import Commands, ProtocolParser
-from shared.protomanager import ProtoManager
-from shared.pw_monitor import PWM
-from shared.registry import Registry, UpperException
-from shared.socket import BWWebSocketClient
-from shared.syscheck import check_requirements
-from shared.tips import TipEngine
-from shared.utils import crashout, set_prio
-from shared.version import print_version, warn_new_ver
+from shared.alsa          import Alsa
+from shared.cat           import check
+from shared.dirutils      import BW_PATH
+from shared.env           import Env
+from shared.http          import BWHTTPFileClient
+from shared.logger        import Log
+from shared.protocol      import Commands, ProtocolParser
+from shared.protomanager  import ProtoManager
+from shared.pw_monitor    import PWM
+from shared.registry      import Registry, UpperException
+from shared.socket        import BWWebSocketClient
+from shared.syscheck      import check_requirements
+from shared.tips          import TipEngine
+from shared.utils         import crashout, set_prio
+from shared.version       import print_version, warn_new_ver
+
 
 class BotWaveClient:
     """

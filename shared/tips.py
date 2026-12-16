@@ -4,9 +4,9 @@ import psutil
 import threading
 import time
 
-from shared.dirutils import BW_TMP
-from shared.env import Env
-from shared.logger import Log
+from shared.dirutils  import BW_TMP
+from shared.env       import Env
+from shared.logger    import Log
 
 class TipEngine:
     def __init__(self, is_server: bool = True):

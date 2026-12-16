@@ -1,8 +1,9 @@
 import hashlib
 import sys
-from pathlib import Path
+from pathlib        import Path
 
-from .logger import Log
+from shared.logger  import Log
+
 
 def check():
     # checks for system integrity, trust.

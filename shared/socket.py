@@ -1,12 +1,13 @@
 import asyncio
 import ssl
-from typing import Any, Awaitable, Callable
-from websockets.exceptions import ConnectionClosed
-from websockets.asyncio.client import ClientConnection, connect
-from websockets.asyncio.server import ServerConnection, serve
+from typing                     import Any, Awaitable, Callable
+from websockets.exceptions      import ConnectionClosed
+from websockets.asyncio.client  import ClientConnection, connect
+from websockets.asyncio.server  import ServerConnection, serve
 
-from shared.env import Env
-from shared.logger import Log
+from shared.env                 import Env
+from shared.logger              import Log
+
 
 PING_INTERVAL = 30
 PING_TIMEOUT = 5

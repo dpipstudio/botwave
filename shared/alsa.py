@@ -10,8 +10,9 @@ try:
 except ImportError:
     ALSA_AVAILABLE = False
 
-from shared.logger import Log
-from shared.env import Env
+from shared.logger  import Log
+from shared.env     import Env
+
 
 class Alsa:
     def __init__(self):

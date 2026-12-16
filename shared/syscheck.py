@@ -1,11 +1,12 @@
-from pathlib import Path
 import os
 import sys
-from typing import Optional
+from pathlib          import Path
+from typing           import Optional
 
-from shared.dirutils import BW_PATH
-from shared.env import Env
-from shared.logger import Log
+from shared.dirutils  import BW_PATH
+from shared.env       import Env
+from shared.logger    import Log
+
 
 def is_valid_executable(path: str) -> bool:
     return os.path.isfile(path) and os.access(path, os.X_OK)

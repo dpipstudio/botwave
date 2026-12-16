@@ -1,6 +1,7 @@
-from typing import Any
+from typing      import Any
 
-from shared.ops import CliOp
+from shared.ops  import CliOp
+
 
 class QueueOp(CliOp):
     """

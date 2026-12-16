@@ -1,10 +1,10 @@
-# piwave monitor: monitors whenever the playback starts or ends
 import asyncio
 import inspect
 import threading
 import time
-from piwave import PiWave
-from typing import Callable
+from piwave       import PiWave
+from typing       import Callable
+
 
 class PWM: #pwm hehehe
     def __init__(self, check_interval: float = 1):

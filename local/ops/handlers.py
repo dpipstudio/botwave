@@ -1,10 +1,11 @@
 import os
-from typing import Any
+from typing           import Any
 
-from shared.env import Env
-from shared.logger import Log
-from shared.ops import GeneralOp
-from shared.protocol import PROTOCOL_VERSION
+from shared.env       import Env
+from shared.logger    import Log
+from shared.ops       import GeneralOp
+from shared.protocol  import PROTOCOL_VERSION
+
 
 class HandlersEventsOp(GeneralOp):
     """

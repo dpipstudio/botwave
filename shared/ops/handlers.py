@@ -1,7 +1,8 @@
-from typing import Any
+from typing           import Any
 
-from shared.dirutils import BW_PATH
-from shared.ops import CliOp
+from shared.dirutils  import BW_PATH
+from shared.ops       import CliOp
+
 
 class HandlersCliOp(CliOp):
     """

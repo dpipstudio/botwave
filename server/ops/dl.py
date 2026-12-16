@@ -1,11 +1,12 @@
 import urllib.parse
-from pathlib import Path
-from typing import Any
+from pathlib          import Path
+from typing           import Any
 
-from shared.logger import Log
-from shared.ops import CliOp
-from shared.protocol import Commands
-from shared.security import URLValidator
+from shared.logger    import Log
+from shared.ops       import CliOp
+from shared.protocol  import Commands
+from shared.security  import URLValidator
+
 
 class DownloadOp(CliOp):
     """

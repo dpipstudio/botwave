@@ -1,8 +1,9 @@
-from typing import Any
+from typing           import Any
 
-from shared.logger import Log
-from shared.ops import CliOp
-from shared.registry import UpperException
+from shared.logger    import Log
+from shared.ops       import CliOp
+from shared.registry  import UpperException
+
 
 class ExitOp(CliOp):
     """

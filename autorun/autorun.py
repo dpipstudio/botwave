@@ -12,14 +12,15 @@ import sys
 import subprocess
 import argparse
 import platform
-from pathlib import Path
-from typing import Any
-from dlogger import DLogger
+from pathlib       import Path
+from typing        import Any
+from dlogger       import DLogger
 
 # using this to access to the shared dir files
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 
 from shared.dirutils import BW_PATH
+
 
 # Configuration
 VENV_PYTHON = str(Path(BW_PATH) / "venv" / "bin" / "python3")

@@ -2,14 +2,15 @@ import asyncio
 import fnmatch
 import os
 import shlex
-from typing import Any, TYPE_CHECKING
+from typing             import Any, TYPE_CHECKING
 
-from shared.env import Env
-from shared.logger import Log
+from shared.env         import Env
+from shared.logger      import Log
 
 if TYPE_CHECKING:
-    from local.local import BotWaveLocal
-    from server.server import BotWaveServer
+    from local.local    import BotWaveLocal
+    from server.server  import BotWaveServer
+
 
 class Queue:
     """Queue system for managing and playing broadcast files in sequence.

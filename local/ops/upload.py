@@ -1,12 +1,12 @@
-from pathlib import Path
-from typing import Any
+from pathlib           import Path
+from typing            import Any
 
-from shared.converter import Converter, ConvertError, SUPPORTED_EXTENSIONS
-from shared.dirutils import BW_PATH
-from shared.env import Env
-from shared.logger import Log
-from shared.ops import CliOp
-from shared.security import PathValidator, SecurityError
+from shared.converter  import Converter, ConvertError, SUPPORTED_EXTENSIONS
+from shared.dirutils   import BW_PATH
+from shared.env        import Env
+from shared.logger     import Log
+from shared.ops        import CliOp
+from shared.security   import PathValidator, SecurityError
 
 class UploadOp(CliOp):
     """
