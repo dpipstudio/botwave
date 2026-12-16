@@ -1,4 +1,5 @@
 import os
+import urllib.parse
 
 class SecurityError(Exception):
     pass
@@ -135,3 +136,24 @@ class PathValidator:
                 continue
         
         raise SecurityError(f"Access denied: {source_path} is not in allowed directories")
+
+
+class URLValidator:
+    @staticmethod
+    def is_web_url(url: str) -> bool:
+        """
+        Check that a URL is http(s) and has a host.
+        
+        Args:
+            url: The URL to check
+            
+        Returns:
+            True if the URL can be downloaded from
+        """
+        try:
+            parsed_url = urllib.parse.urlparse(url)
+
+        except ValueError:
+            return False
+
+        return parsed_url.scheme in ("http", "https") and bool(parsed_url.hostname)
