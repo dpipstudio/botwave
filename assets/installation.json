@@ -1,6 +1,10 @@
 {
   "releases": [
     {
+      "codename": "v1.2.15-aloe",
+      "commit": "f29d827a055f357cf902964d1cf64d1d46255b5d"
+    },
+    {
       "codename": "v1.2.14-olax-rev-1",
       "commit": "e1caf1247b163fcb624224ebbf90a6ca9cbbadd6"
     },
