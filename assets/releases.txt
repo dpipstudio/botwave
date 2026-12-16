@@ -14,6 +14,18 @@
 # - Release description: detailed information about the release
 # - =--- END ---=: marks the end of the release 
 
+=--- v1.2.15-aloe ---=
+### What Changed
+- **`dl` command security fix**: `dl` now only accepts `http` and `https` URLs, on `bw-server`, `bw-local` and `bw-client`. Before, other URL types were not rejected, so something like `file:///etc/file.<audio ext>` could be used to copy a file from the machine into the uploads directory, bypassing the usual path restrictions.
+
+- **Credits**: This issue was automatically discovered by an AI agent from [uc.surf](https://uc.surf) and reported to us by email.
+
+### Behavior Change
+> [!WARNING]
+> If you have scripts or handlers that use `dl` with another URL type (`file://`, `ftp://`, etc.), they will now fail. Use an `http(s)` URL, or the `upload` command for local files.
+
+=--- END ---=
+
 =--- v1.2.14-olax-rev-1 ---=
 ### What Changed
 - **Fixed false crash banner on bad arguments**: Starting `bw-server`, `bw-client` or `bw-local` with an unknown or misspelled option (for example `bw-local --skip-chcks`) used to print the help, and then also show the "had a fatal error" banner, as if BotWave had crashed. Now it prints the help followed by a clear error message, and exits cleanly with no crash banner.
