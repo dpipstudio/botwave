@@ -1,6 +1,10 @@
 {
   "releases": [
     {
+      "codename": "v1.2.16-pieris",
+      "commit": "63b74c14758aa2f9c6a607f6ad9713f827f66f78"
+    },
+    {
       "codename": "v1.2.15-aloe",
       "commit": "f29d827a055f357cf902964d1cf64d1d46255b5d"
     },
