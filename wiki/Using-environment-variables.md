@@ -169,7 +169,7 @@ Here is a full list of every supported variable, organized by component.
 | `HTTP_CHUNK_SIZE` | int | `65536` | no | Chunk size in bytes for file transfers. |
 | **Remote Command Handler** | | | | |
 | `REMOTE_CMD_PORT` | int | *(none)* | yes | Port the remote command handler listens on. Disabled if not set. |
-| `REMOTE_BLOCKED_CMD` | str | `alias,get,set,<,\|` | no | Comma-separated list of commands blocked over remote connection. |
+| `REMOTE_BLOCKED_CMD` | str | `alias,get,set,<,\|,exit` | no | Comma-separated list of commands blocked over remote connection. `exit` cannot be removed (will be automatically re-added). |
 | `ALLOW_REMOTE_BLOCKED_COMMANDS_I_KNOW_WHAT_IM_DOING` | bool | `false` | no | Bypasses the blocked command list. Grants full remote shell access. Use only in isolated/trusted environments. |
 | `INTERPOLATE_REMOTE` | bool | `false` | no | Allow environment variables interpolation in remote commands. |
 | `REMOTE_CMD_WELCOME` | str | *(none)* | no | Message displayed to clients upon connecting to the remote command handler. |
@@ -231,7 +231,7 @@ Here is a full list of every supported variable, organized by component.
 | `DOTENV_PATH` | str | `.env` | no | Path to the `.env` file. Must be set before launch to take effect. |
 | **Remote Command Handler** | | | | |
 | `REMOTE_CMD_PORT` | int | *(none)* | yes | Port the remote command handler listens on. Disabled if not set. |
-| `REMOTE_BLOCKED_CMD` | str | `alias,get,set,<,\|` | no | Comma-separated list of commands blocked over remote connection. |
+| `REMOTE_BLOCKED_CMD` | str | `alias,get,set,<,\|,exit` | no | Comma-separated list of commands blocked over remote connection. `exit` cannot be removed (will be automatically re-added). |
 | `ALLOW_REMOTE_BLOCKED_COMMANDS_I_KNOW_WHAT_IM_DOING` | bool | `false` | no | Bypasses the blocked command list. Grants full remote shell access. Use only in isolated/trusted environments. |
 | `INTERPOLATE_REMOTE` | bool | `false` | no | Allow environment variables interpolation in remote commands. |
 | `REMOTE_CMD_WELCOME` | str | *(none)* | no | Message displayed to clients upon connecting to the remote command handler. |
