@@ -72,7 +72,7 @@ class BotWaveLocal:
         self.last_argv: list[str] = []
         self.running: bool = False
 
-    async def cmd_exec(self, command: str, interpolate: bool = True):
+    async def cmd_exec(self, command: str, interpolate: bool = True, blocked: list[str] = []):
         # dont execute if the command comes from a stopped handler
         if self.handlers_executor.stopped:
             return
@@ -116,6 +116,10 @@ class BotWaveLocal:
 
             cmd = cmd_parts[0].lower()
             cmd_parts.pop(0)
+
+            if cmd in blocked:
+                Log.warning(f"Hmmm, you can't do that. ;)")
+                return
 
             found = await self.registry.dispatch(cmd, is_cmd=True, cmd_parts=cmd_parts)
 
