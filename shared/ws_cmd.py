@@ -39,9 +39,9 @@ class WSCMDH: # WebSocket Command Handler
     def blocked_commands(self):
         blocked_env = Env.get("REMOTE_BLOCKED_CMD")
         if blocked_env:
-            return [cmd for cmd in blocked_env.split(",") if cmd.strip()]
+            return [cmd.strip().lower() for cmd in blocked_env.split(",") if cmd.strip()]
 
-        return ['alias', 'get', 'set', '<', '|'] # defaults
+        return ['alias', 'get', 'set', '<', '|', 'exit'] # defaults
 
     def start(self):
         
@@ -125,10 +125,10 @@ class WSCMDH: # WebSocket Command Handler
                 await self._close_client(websocket)
                 return
 
-            if command in self.blocked_commands and not self.allow_commands:
-                Log.warning(f"Hmmm, you can't do that. ;)")
-                return
+        blocked = ['exit'] # a remote user should never be able to stop the app
+        if not self.allow_commands:
+            blocked += self.blocked_commands
 
         Log.set_remote_cmd(websocket) # Output of the exec cmd will eventually be isolated
-        await self.command_executor(message, interpolate=Env.get_bool("INTERPOLATE_REMOTE"))
+        await self.command_executor(message, interpolate=Env.get_bool("INTERPOLATE_REMOTE"), blocked=blocked)
         Log.clear_remote_cmd()
