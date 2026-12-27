@@ -14,6 +14,16 @@
 # - Release description: detailed information about the release
 # - =--- END ---=: marks the end of the release 
 
+=--- v1.2.16-pieris ---=
+### What Changed
+- **Remote CLI security fix**: Blocked commands (like `<`, `get` or `set`) could still be run by a remote user by writing them in a specific way, which could lead to running any shell command on the host. Commands are now checked right before they are executed, on both `bw-server` and `bw-local`.
+
+- **`REMOTE_BLOCKED_CMD` parsing**: Spaces and uppercase letters in your custom list are now ignored, so `get, SET` works as expected.
+
+> [!IMPORTANT]
+> If you use the remote CLI (`--rc`), please update as soon as possible.
+=--- END ---=
+
 =--- v1.2.15-aloe ---=
 ### What Changed
 - **`dl` command security fix**: `dl` now only accepts `http` and `https` URLs, on `bw-server`, `bw-local` and `bw-client`. Before, other URL types were not rejected, so something like `file:///etc/file.<audio ext>` could be used to copy a file from the machine into the uploads directory, bypassing the usual path restrictions.
